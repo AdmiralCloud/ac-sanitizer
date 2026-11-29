@@ -1,3 +1,12 @@
+## [6.1.10](https://github.com/mmpro/ac-sanitizer/compare/v6.1.9..v6.1.10) (2026-11-29 15:17:54)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [09cb00fbe2a3ca1f0cfc881b5f3cb8689134332a](https://github.com/mmpro/ac-sanitizer/commit/09cb00fbe2a3ca1f0cfc881b5f3cb8689134332a)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.5 <noreply@anthropic.com>
 ## [6.1.9](https://github.com/mmpro/ac-sanitizer/compare/v6.1.8..v6.1.9) (2026-11-29 14:59:49)
 
 
