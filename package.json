@@ -9,7 +9,7 @@
   "dependencies": {
     "ac-countrylist": "^1.0.27",
     "ac-file-extensions": "^2.0.30",
-    "ac-ip": "^5.0.11",
+    "ac-ip": "^5.0.12",
     "chai": "^4.5.0",
     "date-and-time": "^4.8.0",
     "hashids": "^2.3.0",
